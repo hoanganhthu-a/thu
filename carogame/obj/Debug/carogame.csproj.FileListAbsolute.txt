@@ -1,0 +1,7 @@
+D:\LTM\carogame\bin\Debug\carogame.exe.config
+D:\LTM\carogame\bin\Debug\carogame.exe
+D:\LTM\carogame\bin\Debug\carogame.pdb
+D:\LTM\carogame\obj\Debug\carogame.csproj.AssemblyReference.cache
+D:\LTM\carogame\obj\Debug\carogame.csproj.CoreCompileInputs.cache
+D:\LTM\carogame\obj\Debug\carogame.exe
+D:\LTM\carogame\obj\Debug\carogame.pdb
